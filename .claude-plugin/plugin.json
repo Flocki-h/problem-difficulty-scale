@@ -1,0 +1,20 @@
+{
+  "name": "problem-difficulty-scale",
+  "version": "1.0.0",
+  "description": "A 1-100 difficulty scale for math problems, from school arithmetic to the hardest IMO problems, with anchors for AMC, AIME, national olympiads and MOHS.",
+  "author": {
+    "name": "Nurel Abdisamatov",
+    "url": "https://github.com/Flocki-h"
+  },
+  "homepage": "https://github.com/Flocki-h/problem-difficulty-scale",
+  "repository": "https://github.com/Flocki-h/problem-difficulty-scale",
+  "license": "MIT",
+  "keywords": [
+    "math",
+    "olympiad",
+    "difficulty",
+    "imo",
+    "mohs",
+    "aime"
+  ]
+}

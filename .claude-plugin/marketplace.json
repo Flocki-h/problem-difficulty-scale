@@ -1,0 +1,14 @@
+{
+  "name": "flocki-h",
+  "description": "Skills for olympiad math training",
+  "owner": {
+    "name": "Nurel Abdisamatov"
+  },
+  "plugins": [
+    {
+      "name": "problem-difficulty-scale",
+      "source": "./",
+      "description": "Rates math problems on one 1-100 scale, from school arithmetic to the hardest IMO problems."
+    }
+  ]
+}
